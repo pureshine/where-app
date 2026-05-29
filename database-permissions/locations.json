@@ -1,0 +1,1 @@
+{"read":"doc.openid == auth.openid","create":"doc.openid == auth.openid","update":"doc.openid == auth.openid","delete":"doc.openid == auth.openid"}
